@@ -117,3 +117,9 @@ Cressi devices also have a Nordic UART service, which must be ignored!
  * Characteristics:
    - Rx: `00000101-8c3b-4f2c-a59e-8c08224f3253` (read, write, indicate)
    - Tx: `00000201-8c3b-4f2c-a59e-8c08224f3253` (read, write, indicate)
+
+## Seac
+
+ * Service: `84968ffe-d26d-478a-b953-5010bcf58bca`
+ * Characteristics:
+   - Rx/Tx: `43c620c2-1b09-4951-bc1e-9c75298cddeb` (read, write)
