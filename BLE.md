@@ -44,6 +44,13 @@
  * Characteristics:
    - Rx/Tx: `27b7570b-359e-45a3-91bb-cf7e70049bd2` (read, write-without-response, notify)
 
+The Perdix 3 uses a different variant:
+
+ * Service: `1aa44039-1667-4b29-87cc-dfecaaf31d97`
+ * Characteristics:
+   - Rx: `e8460acd-e525-477d-bc50-c743e08d23f4` (write-without-response)
+   - Tx: `cd5683d6-eb69-4012-9e5b-9083e419cef2` (notify)
+
 ## Mares
 
  * Service: `544e326b-5b72-c6b0-1c46-41c1bc448118`
